@@ -1,0 +1,15 @@
+%nprocshared=2
+%Mem=1gb
+%chk=hf_bsse_co2_dimer5.chk
+# hf/3-21g counterpoise=2 Nosymm
+
+co2_dimer
+
+0 1 0 1 0 1
+C(Fragment=1)          0.55934        1.59851        0.00000
+O(Fragment=1)          1.66659        1.91921        0.00000
+O(Fragment=1)         -0.55934        1.29586        0.00000
+C(Fragment=2)         -0.55934       -1.59851        0.00000
+O(Fragment=2)          0.55934       -1.29586        0.00000
+O(Fragment=2)         -1.66659       -1.91921        0.00000
+

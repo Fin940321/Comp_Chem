@@ -1,0 +1,13 @@
+%nprocshared=2
+%Mem=1gb
+%chk=ClCHO.chk
+# hf/3-21g opt freq
+
+opt freq ClCHO at hf/3-21g
+
+0 1
+O  
+C       1        1.22696
+Cl      2        1.73068     1      127.34730
+H       2        1.10229     1      119.93976     3      180.00000
+

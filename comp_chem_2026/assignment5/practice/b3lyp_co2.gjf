@@ -1,0 +1,12 @@
+%nprocshared=2
+%Mem=1gb
+%chk=b3lyp_co2.chk
+# opt freq b3lyp/6-31g(d) nosymm
+
+co2 monomer using b3lyp/6-31g(d)
+
+0 1
+C     -1.229050    1.716240    0.425665
+O     -2.264130    1.474620   -0.054552
+O     -0.193306    1.953760    0.905734
+

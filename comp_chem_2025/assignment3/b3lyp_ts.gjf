@@ -1,0 +1,16 @@
+%nprocshared=2
+%Mem=1gb
+%chk=b3lyp_ts.chk
+# b3lyp/6-31g(d) opt=(ts,noeigentest,calcfc) freq
+
+opt freq transition state at b3lyp/6-31g(d)
+
+0 1
+C  
+C       1        1.49711
+H       1        1.09227     2      109.54183
+H       3        1.39452     1       72.86570     2      303.61849
+H       1        1.09315     2      109.13279     3      119.22225
+O       2        1.22680     1      123.12043     3       60.77769
+H       2        1.10299     1      115.90560     3      240.77757
+

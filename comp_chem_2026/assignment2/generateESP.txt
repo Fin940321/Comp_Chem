@@ -1,0 +1,5 @@
+# To get electron density cube file
+cubegen 0 density=SCF molecule.fchk molecule-dens.cube
+
+# To obtain electrostatic potential cube file
+cubegen 0 potential=SCF molecule.fchk molecule-pot.cube

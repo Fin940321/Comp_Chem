@@ -1,0 +1,13 @@
+%nprocshared=2
+%Mem=1gb
+%chk=b3lyp_ClCHO.chk
+# b3lyp/6-31g(d) opt freq
+
+opt freq ClCHO at b3lyp/6-31g(d)
+
+0 1
+O  
+C       1        1.22696
+Cl      2        1.73068     1      127.34730
+H       2        1.10229     1      119.93976     3      180.00000
+
